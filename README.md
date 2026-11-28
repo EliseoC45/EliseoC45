@@ -13,14 +13,13 @@
 ### En qué estoy trabajando / aprendiendo
 
 - 🚀 Construyendo APIs REST y servicios backend con **Java** y **Spring Boot**.
-- 🛠️ Integrando el backend con interfaces web dinámicas (**HTML, CSS, JavaScript**) y persistencia en **PostgreSQL**.
-- 🇬🇧 Mejorando mi **Inglés Técnico** para documentación y lectura.
+- 📚 Mejorando mi **Inglés Técnico** para documentación y lectura.
 
 ---
 
 ### 🔧 Proyectos Personales
 
-- *(Próximamente: aplicación web full-flow con Spring Boot, PostgreSQL y frontend propio).*
+- *(Próximamente: aplicación web con Spring Boot, PostgreSQL y frontend).*
 
 ---
 
